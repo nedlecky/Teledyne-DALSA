@@ -1,0 +1,771 @@
+{
+    "engine": {
+        "imageSourceMgr": {
+            "__valueOrder": [
+                "fileA"
+            ],
+            "fileA": {
+                "acquired_lines": {
+                    "number": 0
+                },
+                "bytespp": {
+                    "number": 1
+                },
+                "create_id": "file",
+                "device": {
+                    "string": "n/a"
+                },
+                "driver": {
+                    "string": "n/a"
+                },
+                "driver_config": {
+                    "string": "n/a"
+                },
+                "driver_path": {
+                    "string": "n/a"
+                },
+                "file": {
+                    "string": "C:/ProgramData/Teledyne DALSA/Sherlock8x64/images/default.bmp"
+                },
+                "height": {
+                    "number": 480
+                },
+                "name": "fileA",
+                "width": {
+                    "number": 640
+                }
+            }
+        },
+        "program": [
+            {
+                "data": {
+                    "children": [
+                        {
+                            "data": {
+                                "bytespp": {
+                                    "number": 1
+                                },
+                                "enabled": {
+                                    "bool": true
+                                },
+                                "height": {
+                                    "number": 480
+                                },
+                                "image_source": {
+                                    "supl": "fileA.handle"
+                                },
+                                "name": "acquireA",
+                                "status": {
+                                    "bool": true
+                                },
+                                "timeout": {
+                                    "number": 5000
+                                },
+                                "width": {
+                                    "number": 640
+                                }
+                            },
+                            "id": "image:acquire",
+                            "instr": "acquireA"
+                        },
+                        {
+                            "data": {
+                                "children": [
+                                    {
+                                        "data": {
+                                            "a": {
+                                                "number": 0
+                                            },
+                                            "children": [
+                                                {
+                                                    "data": {
+                                                        "enabled": {
+                                                            "bool": true
+                                                        },
+                                                        "invert": {
+                                                            "bool": false
+                                                        },
+                                                        "method": {
+                                                            "number": 0
+                                                        },
+                                                        "name": "threshold_adaptA",
+                                                        "threshold": {
+                                                            "number": 0
+                                                        },
+                                                        "userdata": {
+                                                            "image": {
+                                                                "showInProgramTree": false
+                                                            }
+                                                        }
+                                                    },
+                                                    "id": "preprocessor:threshold_adapt",
+                                                    "instr": "threshold_adaptA"
+                                                },
+                                                {
+                                                    "data": {
+                                                        "area": {
+                                                            "numbervector": [
+                                                                146,
+                                                                144,
+                                                                135,
+                                                                131,
+                                                                119,
+                                                                113,
+                                                                72,
+                                                                62
+                                                            ]
+                                                        },
+                                                        "bbox_br": {
+                                                            "pointvector": [
+                                                                "281.00000000000000000 202.00000000000000000",
+                                                                "322.00000000000000000 202.00000000000000000",
+                                                                "335.00000000000000000 202.00000000000000000",
+                                                                "295.00000000000000000 202.00000000000000000",
+                                                                "362.00000000000000000 202.00000000000000000",
+                                                                "349.00000000000000000 202.00000000000000000",
+                                                                "265.00000000000000000 202.00000000000000000",
+                                                                "306.00000000000000000 202.00000000000000000"
+                                                            ]
+                                                        },
+                                                        "bbox_tl": {
+                                                            "pointvector": [
+                                                                "270.00000000000000000 187.00000000000000000",
+                                                                "311.00000000000000000 187.00000000000000000",
+                                                                "325.00000000000000000 187.00000000000000000",
+                                                                "284.00000000000000000 187.00000000000000000",
+                                                                "352.00000000000000000 187.00000000000000000",
+                                                                "338.00000000000000000 187.00000000000000000",
+                                                                "258.00000000000000000 187.00000000000000000",
+                                                                "299.00000000000000000 187.00000000000000000"
+                                                            ]
+                                                        },
+                                                        "bboxes": {
+                                                            "bool": false
+                                                        },
+                                                        "calculate_ferets": {
+                                                            "bool": false
+                                                        },
+                                                        "calculate_moments": {
+                                                            "bool": false
+                                                        },
+                                                        "calculate_perimeter": {
+                                                            "bool": false
+                                                        },
+                                                        "centroid": {
+                                                            "pointvector": [
+                                                                "275.77397346496582031 194.52054786682128906",
+                                                                "316.51388549804687500 194.76388931274414063",
+                                                                "330.11111450195312500 194.47407436370849609",
+                                                                "289.42748260498046875 194.53435134887695313",
+                                                                "357.01680755615234375 194.65546226501464844",
+                                                                "344.16814422607421875 194.60176944732666016",
+                                                                "262.97222232818603516 193.73611068725585938",
+                                                                "303.38709640502929688 193.53225803375244141"
+                                                            ]
+                                                        },
+                                                        "connect_8_way": {
+                                                            "bool": true
+                                                        },
+                                                        "count": {
+                                                            "number": 8
+                                                        },
+                                                        "descending": {
+                                                            "bool": true
+                                                        },
+                                                        "detect_black_blobs": {
+                                                            "bool": true
+                                                        },
+                                                        "ellipse_angle": {
+                                                            "numbervector": [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "ellipse_axes": {
+                                                            "bool": false
+                                                        },
+                                                        "ellipse_axes_ratio": {
+                                                            "numbervector": [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "ellipse_major": {
+                                                            "numbervector": [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "ellipse_minor": {
+                                                            "numbervector": [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "ellipse_roundness": {
+                                                            "numbervector": [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "elongation": {
+                                                            "numbervector": [
+                                                                5.729570388793945,
+                                                                5.985601902008057,
+                                                                6.850088119506836,
+                                                                7.45083475112915,
+                                                                8.684586524963379,
+                                                                8.70763874053955,
+                                                                4.280542373657227,
+                                                                5.5920023918151855
+                                                            ]
+                                                        },
+                                                        "enable_sorting": {
+                                                            "bool": true
+                                                        },
+                                                        "enabled": {
+                                                            "bool": true
+                                                        },
+                                                        "feret_angles": {
+                                                            "number": 180
+                                                        },
+                                                        "feret_bbox_angle": {
+                                                            "numbervector": [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "feret_bbox_bl": {
+                                                            "pointvector": [
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000"
+                                                            ]
+                                                        },
+                                                        "feret_bbox_br": {
+                                                            "pointvector": [
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000"
+                                                            ]
+                                                        },
+                                                        "feret_bbox_center": {
+                                                            "pointvector": [
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000"
+                                                            ]
+                                                        },
+                                                        "feret_bbox_lr": {
+                                                            "pointvector": [
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000"
+                                                            ]
+                                                        },
+                                                        "feret_bbox_lt": {
+                                                            "pointvector": [
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000",
+                                                                "249.00000000000000000 184.00000000000000000"
+                                                            ]
+                                                        },
+                                                        "feret_bboxes": {
+                                                            "bool": false
+                                                        },
+                                                        "fiber_length": {
+                                                            "numbervector": [
+                                                                28.922609329223633,
+                                                                29.35858726501465,
+                                                                30.40989875793457,
+                                                                31.2419490814209,
+                                                                32.147560119628906,
+                                                                31.368186950683594,
+                                                                17.555599212646484,
+                                                                18.619993209838867
+                                                            ]
+                                                        },
+                                                        "fiber_width": {
+                                                            "numbervector": [
+                                                                5.047954082489014,
+                                                                4.904868125915527,
+                                                                4.4393439292907715,
+                                                                4.193080425262451,
+                                                                3.7016804218292236,
+                                                                3.6023759841918945,
+                                                                4.101255893707275,
+                                                                3.329754114151001
+                                                            ]
+                                                        },
+                                                        "first_blob_bbox": {
+                                                            "bool": true
+                                                        },
+                                                        "first_centroid": {
+                                                            "point": "275.77397346496582031 194.52054786682128906"
+                                                        },
+                                                        "form_factor": {
+                                                            "numbervector": [
+                                                                0.39746350049972534,
+                                                                0.3853452801704407,
+                                                                0.3492182791233063,
+                                                                0.327759712934494,
+                                                                0.29089540243148804,
+                                                                0.2902839779853821,
+                                                                0.4822715222835541,
+                                                                0.40428024530410767
+                                                            ]
+                                                        },
+                                                        "height": {
+                                                            "numbervector": [
+                                                                16,
+                                                                16,
+                                                                16,
+                                                                16,
+                                                                16,
+                                                                16,
+                                                                16,
+                                                                16
+                                                            ]
+                                                        },
+                                                        "hole_count": {
+                                                            "numbervector": [
+                                                                2,
+                                                                2,
+                                                                1,
+                                                                1,
+                                                                1,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "labels": {
+                                                            "bool": false
+                                                        },
+                                                        "max_area": {
+                                                            "number": 1000000
+                                                        },
+                                                        "max_ellipse_angle": {
+                                                            "number": 180
+                                                        },
+                                                        "max_ellipse_major": {
+                                                            "number": 1000000
+                                                        },
+                                                        "max_ellipse_minor": {
+                                                            "number": 1000000
+                                                        },
+                                                        "max_ellipse_roundness": {
+                                                            "number": 1
+                                                        },
+                                                        "max_feret_height": {
+                                                            "number": 1000000
+                                                        },
+                                                        "max_feret_width": {
+                                                            "number": 1000000
+                                                        },
+                                                        "max_height": {
+                                                            "number": 1000000
+                                                        },
+                                                        "max_hole_count": {
+                                                            "number": 1000000
+                                                        },
+                                                        "max_returned": {
+                                                            "number": 20
+                                                        },
+                                                        "max_width": {
+                                                            "number": 1000000
+                                                        },
+                                                        "min_area": {
+                                                            "number": 1
+                                                        },
+                                                        "min_ellipse_angle": {
+                                                            "number": -180
+                                                        },
+                                                        "min_ellipse_major": {
+                                                            "number": 1
+                                                        },
+                                                        "min_ellipse_minor": {
+                                                            "number": 1
+                                                        },
+                                                        "min_ellipse_roundness": {
+                                                            "number": 0
+                                                        },
+                                                        "min_feret_height": {
+                                                            "number": 1
+                                                        },
+                                                        "min_feret_width": {
+                                                            "number": 1
+                                                        },
+                                                        "min_height": {
+                                                            "number": 1
+                                                        },
+                                                        "min_hole_count": {
+                                                            "number": 0
+                                                        },
+                                                        "min_width": {
+                                                            "number": 1
+                                                        },
+                                                        "name": "connectivity_binaryA",
+                                                        "perimeter_length": {
+                                                            "numbervector": [
+                                                                67.94112396240234,
+                                                                68.52690887451172,
+                                                                69.698486328125,
+                                                                70.87005615234375,
+                                                                71.698486328125,
+                                                                69.94112396240234,
+                                                                43.3137092590332,
+                                                                43.89949417114258
+                                                            ]
+                                                        },
+                                                        "perimeters": {
+                                                            "bool": false
+                                                        },
+                                                        "remove_border_blobs": {
+                                                            "bool": false
+                                                        },
+                                                        "sorting_criteria": {
+                                                            "number": 0
+                                                        },
+                                                        "userdata": {
+                                                            "bbox_br": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "bbox_tl": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "centroid": {
+                                                                "gr_data_workspace_mono8A": {
+                                                                    "hi": false,
+                                                                    "label": true,
+                                                                    "label_x": 287.7739734649658,
+                                                                    "label_y": 206.5205478668213
+                                                                },
+                                                                "gr_windows": [
+                                                                    "workspace_mono8A"
+                                                                ]
+                                                            },
+                                                            "ellipse_angle": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "ellipse_axes_ratio": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "ellipse_major": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "ellipse_minor": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "ellipse_roundness": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "elongation": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "feret_bbox_angle": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "feret_bbox_bl": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "feret_bbox_br": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "feret_bbox_center": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "feret_bbox_lr": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "feret_bbox_lt": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "fiber_length": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "fiber_width": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "first_centroid": {
+                                                                "gr_data_workspace_mono8A": {
+                                                                    "hi": false,
+                                                                    "label": true,
+                                                                    "label_x": 12,
+                                                                    "label_y": 12
+                                                                },
+                                                                "gr_windows": [
+                                                                    "workspace_mono8A"
+                                                                ]
+                                                            },
+                                                            "form_factor": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "hole_count": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "image": {
+                                                                "showInProgramTree": false
+                                                            },
+                                                            "perimeter_length": {
+                                                                "showInProgramTree": false
+                                                            }
+                                                        },
+                                                        "width": {
+                                                            "numbervector": [
+                                                                12,
+                                                                12,
+                                                                11,
+                                                                12,
+                                                                11,
+                                                                12,
+                                                                8,
+                                                                8
+                                                            ]
+                                                        }
+                                                    },
+                                                    "id": "algorithm:connectivity_binary",
+                                                    "instr": "connectivity_binaryA"
+                                                }
+                                            ],
+                                            "cx": {
+                                                "number": 310
+                                            },
+                                            "cy": {
+                                                "number": 197.5
+                                            },
+                                            "enabled": {
+                                                "bool": true
+                                            },
+                                            "error_on_roi_outside": {
+                                                "bool": false
+                                            },
+                                            "h": {
+                                                "number": 27
+                                            },
+                                            "interpolation": {
+                                                "number": 0
+                                            },
+                                            "label_pos": {
+                                                "point": "10.00000000000000000 -20.00000000000000000"
+                                            },
+                                            "lock_movement": {
+                                                "bool": false
+                                            },
+                                            "mask_input": {
+                                                "bool": false
+                                            },
+                                            "mask_output": {
+                                                "bool": false
+                                            },
+                                            "modify_image": {
+                                                "bool": true
+                                            },
+                                            "name": "rectA",
+                                            "pass": {
+                                                "bool": true
+                                            },
+                                            "plugin_data": {
+                                                "mask_descr": {
+                                                    "invert": false
+                                                }
+                                            },
+                                            "proc_slots": {
+                                                "boolvector": [
+                                                    true,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    true,
+                                                    false,
+                                                    false,
+                                                    false,
+                                                    false
+                                                ]
+                                            },
+                                            "roi_in_image": {
+                                                "bool": true
+                                            },
+                                            "show_roi": {
+                                                "bool": true
+                                            },
+                                            "tolerance": [
+                                            ],
+                                            "userdata": {
+                                                "image": {
+                                                    "showInProgramTree": false
+                                                },
+                                                "parent_image": {
+                                                    "showInProgramTree": false
+                                                },
+                                                "pass": {
+                                                    "showInProgramTree": false
+                                                },
+                                                "roi_in_image": {
+                                                    "showInProgramTree": false
+                                                }
+                                            },
+                                            "w": {
+                                                "number": 122
+                                            }
+                                        },
+                                        "id": "roi:rectangle",
+                                        "instr": "rectA"
+                                    }
+                                ],
+                                "display_palette": {
+                                    "number": 0
+                                },
+                                "enabled": {
+                                    "bool": true
+                                },
+                                "executed_by_thread": {
+                                    "string": "main"
+                                },
+                                "grid_size": {
+                                    "number": 50
+                                },
+                                "name": "workspace_mono8A",
+                                "pass": {
+                                    "bool": true
+                                },
+                                "plugin_data": {
+                                    "overlay_data": "AAAAIwAAACgAYwBvAG4AbgBlAGMAdABpAHYAaQB0AHkAXwBiAGkAbgBhAHIAeQBBAAAAAgAAABwAbABpAGcAaAB0AHMAdABlAGUAbABiAGwAdQBlAAAAAQAAAAEAAAAQQHDgAAAAAABAZ2AAAAAAAEBxkAAAAAAAQGdgAAAAAAAAAAAQQHGQAAAAAABAZ2AAAAAAAEBxkAAAAAAAQGlAAAAAAAAAAAAQQHGQAAAAAABAaUAAAAAAAEBw4AAAAAAAQGlAAAAAAAAAAAAQQHDgAAAAAABAaUAAAAAAAEBw4AAAAAAAQGdgAAAAAAAAAAAkAAAAKABjAG8AbgBuAGUAYwB0AGkAdgBpAHQAeQBfAGIAaQBuAGEAcgB5AEE="
+                                },
+                                "show_grid": {
+                                    "bool": false
+                                },
+                                "src_image": {
+                                    "supl": "acquireA.image"
+                                },
+                                "tolerance": [
+                                ],
+                                "userdata": {
+                                    "handle": {
+                                        "showInProgramTree": false
+                                    },
+                                    "image": {
+                                        "showInProgramTree": false
+                                    },
+                                    "pass": {
+                                        "showInProgramTree": false
+                                    },
+                                    "window_geometry": {
+                                        "hScroll": 0,
+                                        "height": 580,
+                                        "maximized": false,
+                                        "posx": 0,
+                                        "posy": 0,
+                                        "vScroll": 0,
+                                        "width": 680,
+                                        "zoom": 1
+                                    }
+                                }
+                            },
+                            "id": "system:imageworkspace_m8",
+                            "instr": "workspace_mono8A"
+                        }
+                    ],
+                    "enabled": {
+                        "bool": true
+                    },
+                    "name": "main",
+                    "run_count": {
+                        "number": 1395
+                    },
+                    "run_on": {
+                        "number": 0
+                    },
+                    "runs_per_second": {
+                        "number": 363.9255192641034
+                    },
+                    "tab_index": {
+                        "number": 0
+                    },
+                    "time_since_last_call": {
+                        "number": 1.9988999962806702
+                    }
+                },
+                "id": "system:subroutine",
+                "instr": "main"
+            }
+        ]
+    },
+    "info": {
+        "engine build": "x86_64 Nov 11 2021 10:58:52",
+        "engine storage version": 1,
+        "engine version": 1,
+        "os running": "x86_64 Windows 10 (10.0)",
+        "program save time": "15 Nov 2021 13:09:52 -0600"
+    },
+    "tabbedMode": false,
+    "watchedValues": [
+    ]
+}
