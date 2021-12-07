@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<!--  Friday, November 26, 2021 03:43:52  -->
+<!--  Sunday, December 05, 2021 16:51:59  -->
 
 <Investigation
 	Version="7030106"
@@ -11,11 +11,11 @@
 <Var
 	RtName="Count"
 	RtType="1"
-	RtId="2141768941840"
+	RtId="2342930157360"
 	ValType="258">
 <Obj
 	Type="3"
-	Val="1780509"
+	Val="1798410"
 />
 </Var>
 </Variables>
@@ -40,38 +40,52 @@
 />
 <FileIoMgr>
 <FileIo
-	RtId="2141769031872"
+	RtId="2342923755040"
 />
 <FileIo
-	RtId="2141760074000"
+	RtId="2342923752560"
 />
 <FileIo
-	RtId="2141522116800"
+	RtId="2342923754048"
 />
 <FileIo
-	RtId="2141761748640"
+	RtId="2342923749584"
 />
 <FileIo
-	RtId="2141761749136"
+	RtId="2342923756032"
 />
 <FileIo
-	RtId="2141768708080"
+	RtId="2342923751072"
 />
 <FileIo
-	RtId="2141768708576"
+	RtId="2342923752064"
 />
 <FileIo
-	RtId="2141694146176"
+	RtId="2342923753552"
 />
 <FileIo
-	RtId="2141694146672"
+	RtId="2342923755536"
 />
 <FileIo
-	RtId="2141694147168"
+	RtId="2342923750576"
 />
 </FileIoMgr>
-<SerialIoMgr
+<SerialIoMgr>
+<SerialIo
+	BaudRate="9600"
+	DataBits="8"
+	Parity="0"
+	StopBits="0"
+	FlowControl="0"
 />
+<SerialIo
+	BaudRate="9600"
+	DataBits="8"
+	Parity="0"
+	StopBits="0"
+	FlowControl="0"
+/>
+</SerialIoMgr>
 <UdpIoMgr
 />
 <EthernetIpMgr
@@ -99,7 +113,7 @@
 <Sub
 	RtName="Main"
 	RtType="5"
-	RtId="2141755112016"
+	RtId="2342930728912"
 	ParentInstr="0"
 	InstrType="2"
 	Collapsed="0"
@@ -114,7 +128,7 @@
 <Instruction
 	RtName="Alignment"
 	RtType="5"
-	RtId="2141761131840"
+	RtId="2342916851120"
 	ParentInstr="0"
 	InstrType="3"
 	Collapsed="0"
@@ -126,16 +140,16 @@
 	DisplayOrigin="0"
 	PalType="1"
 	ShowRawPixels="1"
-	Zoom="1"
-	WndPosLeft="5"
-	WndPosTop="4"
-	WndPosRight="1305"
-	WndPosBottom="994"
+	Zoom="0.5"
+	WndPosLeft="83"
+	WndPosTop="32"
+	WndPosRight="743"
+	WndPosBottom="615"
 	WndPosShowCmd="1"
 	WndPosPtScrollX="0"
 	WndPosPtScrollY="0"
-	WndPosSizeScrollX="1279"
-	WndPosSizeScrollY="1027"
+	WndPosSizeScrollX="639"
+	WndPosSizeScrollY="513"
 	WndToolbarVisible="1"
 	bLogImages="0"
 	bDisableNumFile="0"
@@ -163,7 +177,7 @@
 	AcqTimeoutNoErrSkipExec="0">
 <Inputs>
 <id0
-	RtId="2141769068240"
+	RtId="2342927872528"
 	Connected="0">
 <Obj
 	Type="1"
@@ -173,7 +187,7 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2141768516720"
+	RtId="2342917422720"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -181,14 +195,14 @@
 	Lmark="0">
 <Obj
 	Type="3"
-	Val="29.466200023889542"
+	Val="28.066399991512299"
 />
 <Annot
 	Type="6"
 	X="-1"
 	Y="-1"
 	Clr="0"
-	Text="acq time: 29.47"
+	Text="acq time: 28.07"
 	Display="1"
 	Highlight="0"
 	So="0">
@@ -199,7 +213,7 @@
 </Annot>
 </id0>
 <id1
-	RtId="2141769346944"
+	RtId="2342917417120"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -225,7 +239,7 @@
 </Annot>
 </id1>
 <id2
-	RtId="2141769347744"
+	RtId="2342917421120"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -266,7 +280,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769079472"
+	RtId="2342926134544"
 	ValType="1027">
 <Obj
 	Type="10">
@@ -279,16 +293,16 @@
 <Instruction
 	RtName="Begin"
 	RtType="5"
-	RtId="2141767902464"
-	ParentInstr="2141761131840"
+	RtId="2342937028160"
+	ParentInstr="2342916851120"
 	InstrType="4"
 	Collapsed="0"
-	ParentSo="2141761131840"
+	ParentSo="2342916851120"
 />
 <Instruction
 	RtName="CenterM"
 	RtType="5"
-	RtId="2141769348544"
+	RtId="2342927558160"
 	ParentInstr="0"
 	InstrType="1"
 	Collapsed="0"
@@ -307,7 +321,7 @@
 	Selected="0"
 	Tolerance="0"
 	Cond="FALSE"
-	RoiSoRtId="2141761131840"
+	RoiSoRtId="2342916851120"
 	RoiAlignId="0">
 <Coords
 	Rotation="0"
@@ -332,7 +346,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769074832"
+	RtId="2342926135504"
 	ValType="1028">
 <Obj
 	Type="10">
@@ -345,7 +359,7 @@
 <Instruction
 	RtName="XM"
 	RtType="5"
-	RtId="2141769349744"
+	RtId="2342927559392"
 	ParentInstr="0"
 	InstrType="1"
 	Collapsed="0"
@@ -357,21 +371,21 @@
 	HdrLocked="0"
 	HdrLine="0"
 	HdrAnchorCoord="0"
-	HdrLocX="495"
+	HdrLocX="397"
 	HdrLocY="508"
 	WriteChanges="0"
 	Locked="0"
 	Selected="0"
 	Tolerance="0"
 	Cond="FALSE"
-	RoiSoRtId="2141761131840"
+	RoiSoRtId="2342916851120"
 	RoiAlignId="0">
 <Coords
 	Rotation="0"
 	Elements="2">
 <Val
 	Size="2"
-	Value="(490,513),(790,513)"
+	Value="(392,513),(874,512)"
 />
 </Coords>
 <OrgCoords
@@ -379,7 +393,7 @@
 	Elements="2">
 <Val
 	Size="2"
-	Value="(490,513),(790,513)"
+	Value="(392,513),(874,512)"
 />
 </OrgCoords>
 <Preprocessors
@@ -389,7 +403,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769074672"
+	RtId="2342926135024"
 	ValType="1028">
 <Obj
 	Type="10">
@@ -402,7 +416,7 @@
 <Instruction
 	RtName="YM"
 	RtType="5"
-	RtId="2141761654528"
+	RtId="2342927560624"
 	ParentInstr="0"
 	InstrType="1"
 	Collapsed="0"
@@ -415,20 +429,20 @@
 	HdrLine="0"
 	HdrAnchorCoord="0"
 	HdrLocX="644"
-	HdrLocY="384"
+	HdrLocY="282"
 	WriteChanges="0"
 	Locked="0"
-	Selected="0"
+	Selected="1"
 	Tolerance="0"
 	Cond="FALSE"
-	RoiSoRtId="2141761131840"
+	RoiSoRtId="2342916851120"
 	RoiAlignId="0">
 <Coords
 	Rotation="0"
 	Elements="2">
 <Val
 	Size="2"
-	Value="(639,389),(639,639)"
+	Value="(639,287),(639,731)"
 />
 </Coords>
 <OrgCoords
@@ -436,7 +450,7 @@
 	Elements="2">
 <Val
 	Size="2"
-	Value="(639,389),(639,639)"
+	Value="(639,287),(639,731)"
 />
 </OrgCoords>
 <Preprocessors
@@ -446,7 +460,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769079792"
+	RtId="2342926135184"
 	ValType="1028">
 <Obj
 	Type="10">
@@ -460,15 +474,15 @@
 	FormulaId="_Ipe_Numeric_Increment_"
 	RtName="Counter"
 	RtType="5"
-	RtId="2141767905456"
+	RtId="2342937042304"
 	ParentInstr="0"
 	InstrType="17"
 	Collapsed="0"
-	Tag="LE_Alignment_Crosshairs-Counter">
+	Tag="LE01_Alignment_Crosshairs-Counter">
 <Inputs>
 <id0
-	RtId="2141769071984"
-	Connected="2141768941840">
+	RtId="2342927872736"
+	Connected="2342930157360">
 <Obj
 	Type="3"
 	Val="0"
@@ -477,25 +491,25 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2141761655728"
-	ConnVar="2141768941840"
+	RtId="2342917420320"
+	ConnVar="2342930157360"
 	Watch="0"
 	SpcOn="0"
 	Hidden="0"
 	Lmark="0">
 <Obj
 	Type="3"
-	Val="1780509"
+	Val="1798410"
 />
 <Annot
 	Type="6"
 	X="2"
 	Y="2"
 	Clr="0"
-	Text="incremented: 1780509.00"
+	Text="incremented: 1798410.00"
 	Display="1"
 	Highlight="1"
-	So="2141761131840">
+	So="2342916851120">
 <Coord
 	Size="0"
 	Value=""
@@ -509,7 +523,7 @@
 <Instruction
 	RtName="imgA"
 	RtType="5"
-	RtId="2141761656528"
+	RtId="2342930518208"
 	ParentInstr="0"
 	InstrType="3"
 	Collapsed="0"
@@ -521,16 +535,16 @@
 	DisplayOrigin="0"
 	PalType="1"
 	ShowRawPixels="1"
-	Zoom="0.5"
-	WndPosLeft="877"
-	WndPosTop="426"
-	WndPosRight="1857"
-	WndPosBottom="1097"
+	Zoom="0.25"
+	WndPosLeft="808"
+	WndPosTop="112"
+	WndPosRight="1308"
+	WndPosBottom="482"
 	WndPosShowCmd="1"
 	WndPosPtScrollX="0"
 	WndPosPtScrollY="0"
-	WndPosSizeScrollX="959"
-	WndPosSizeScrollY="601"
+	WndPosSizeScrollX="480"
+	WndPosSizeScrollY="301"
 	WndToolbarVisible="1"
 	bLogImages="0"
 	bDisableNumFile="0"
@@ -558,7 +572,7 @@
 	AcqTimeoutNoErrSkipExec="0">
 <Inputs>
 <id0
-	RtId="2141769065744"
+	RtId="2342927873360"
 	Connected="0">
 <Obj
 	Type="1"
@@ -568,7 +582,7 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2141693983296"
+	RtId="2342917418720"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -576,14 +590,14 @@
 	Lmark="0">
 <Obj
 	Type="3"
-	Val="37.348800003528595"
+	Val="38.412099987268448"
 />
 <Annot
 	Type="6"
 	X="-1"
 	Y="-1"
 	Clr="0"
-	Text="acq time: 37.35"
+	Text="acq time: 38.41"
 	Display="1"
 	Highlight="0"
 	So="0">
@@ -594,7 +608,7 @@
 </Annot>
 </id0>
 <id1
-	RtId="2141761661520"
+	RtId="2342917425120"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -620,7 +634,7 @@
 </Annot>
 </id1>
 <id2
-	RtId="2141692903328"
+	RtId="2342917417920"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -661,7 +675,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769080752"
+	RtId="2342926132624"
 	ValType="1027">
 <Obj
 	Type="10">
@@ -674,25 +688,25 @@
 <Instruction
 	RtName="End"
 	RtType="5"
-	RtId="2141767905728"
-	ParentInstr="2141761131840"
+	RtId="2342937036864"
+	ParentInstr="2342916851120"
 	InstrType="5"
 	Collapsed="0"
-	ParentSo="2141761131840"
+	ParentSo="2342916851120"
 />
 <Instruction
 	RtName="Begin"
 	RtType="5"
-	RtId="2141767917152"
-	ParentInstr="2141761656528"
+	RtId="2342937031968"
+	ParentInstr="2342930518208"
 	InstrType="4"
 	Collapsed="0"
-	ParentSo="2141761656528"
+	ParentSo="2342930518208"
 />
 <Instruction
 	RtName="CenterC"
 	RtType="5"
-	RtId="2141769713392"
+	RtId="2342927561856"
 	ParentInstr="0"
 	InstrType="1"
 	Collapsed="0"
@@ -711,7 +725,7 @@
 	Selected="0"
 	Tolerance="0"
 	Cond="FALSE"
-	RoiSoRtId="2141761656528"
+	RoiSoRtId="2342930518208"
 	RoiAlignId="0">
 <Coords
 	Rotation="0"
@@ -736,7 +750,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769080592"
+	RtId="2342926132944"
 	ValType="1028">
 <Obj
 	Type="10">
@@ -749,7 +763,7 @@
 <Instruction
 	RtName="XC"
 	RtType="5"
-	RtId="2141769704768"
+	RtId="2342927563088"
 	ParentInstr="0"
 	InstrType="1"
 	Collapsed="0"
@@ -768,7 +782,7 @@
 	Selected="0"
 	Tolerance="0"
 	Cond="FALSE"
-	RoiSoRtId="2141761656528"
+	RoiSoRtId="2342930518208"
 	RoiAlignId="0">
 <Coords
 	Rotation="0"
@@ -793,7 +807,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769077872"
+	RtId="2342926127664"
 	ValType="1028">
 <Obj
 	Type="10">
@@ -806,7 +820,7 @@
 <Instruction
 	RtName="YC"
 	RtType="5"
-	RtId="2141769703536"
+	RtId="2342926041008"
 	ParentInstr="0"
 	InstrType="1"
 	Collapsed="0"
@@ -825,7 +839,7 @@
 	Selected="0"
 	Tolerance="0"
 	Cond="FALSE"
-	RoiSoRtId="2141761656528"
+	RoiSoRtId="2342930518208"
 	RoiAlignId="0">
 <Coords
 	Rotation="0"
@@ -850,7 +864,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2141769074992"
+	RtId="2342926133904"
 	ValType="1028">
 <Obj
 	Type="10">
@@ -863,11 +877,11 @@
 <Instruction
 	RtName="End"
 	RtType="5"
-	RtId="2141767907088"
-	ParentInstr="2141761656528"
+	RtId="2342937039856"
+	ParentInstr="2342930518208"
 	InstrType="5"
 	Collapsed="0"
-	ParentSo="2141761656528"
+	ParentSo="2342930518208"
 />
 </Instructions>
 <Structure>
@@ -875,61 +889,61 @@
 	Parent="0">
 <Children>
 <Child
-	Id="2141755112016"
+	Id="2342930728912"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2141755112016">
+	Parent="2342930728912">
 <Children>
 <Child
-	Id="2141761131840"
+	Id="2342916851120"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2141761131840">
+	Parent="2342916851120">
 <Children>
 <Child
-	Id="2141767902464"
+	Id="2342937028160"
 />
 <Child
-	Id="2141769348544"
+	Id="2342927558160"
 />
 <Child
-	Id="2141769349744"
+	Id="2342927559392"
 />
 <Child
-	Id="2141761654528"
+	Id="2342927560624"
 />
 <Child
-	Id="2141767905456"
+	Id="2342937042304"
 />
 <Child
-	Id="2141761656528"
+	Id="2342930518208"
 />
 <Child
-	Id="2141767905728"
+	Id="2342937036864"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2141761656528">
+	Parent="2342930518208">
 <Children>
 <Child
-	Id="2141767917152"
+	Id="2342937031968"
 />
 <Child
-	Id="2141769713392"
+	Id="2342927561856"
 />
 <Child
-	Id="2141769704768"
+	Id="2342927563088"
 />
 <Child
-	Id="2141769703536"
+	Id="2342926041008"
 />
 <Child
-	Id="2141767907088"
+	Id="2342937039856"
 />
 </Children>
 </Branch>
