@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<!--  Wednesday, December 08, 2021 16:24:50  -->
+<!--  Thursday, December 09, 2021 04:23:06  -->
 
 <Investigation
 	Version="7030106"
@@ -11,21 +11,21 @@
 <Var
 	RtName="MissCount"
 	RtType="1"
-	RtId="2880899409168"
+	RtId="1984206198384"
 	ValType="258">
 <Obj
 	Type="3"
-	Val="28788"
+	Val="31307"
 />
 </Var>
 <Var
 	RtName="CommandCount"
 	RtType="1"
-	RtId="2880899405424"
+	RtId="1984206193632"
 	ValType="258">
 <Obj
 	Type="3"
-	Val="1952"
+	Val="1991"
 />
 </Var>
 </Variables>
@@ -50,34 +50,34 @@
 />
 <FileIoMgr>
 <FileIo
-	RtId="2880898717392"
+	RtId="1984196816848"
 />
 <FileIo
-	RtId="2880898717888"
+	RtId="1984196851248"
 />
 <FileIo
-	RtId="2880898718880"
+	RtId="1983958892736"
 />
 <FileIo
-	RtId="2880898719376"
+	RtId="1984196940704"
 />
 <FileIo
-	RtId="2880898719872"
+	RtId="1983998087408"
 />
 <FileIo
-	RtId="2880898716400"
+	RtId="1983998087904"
 />
 <FileIo
-	RtId="2880899286336"
+	RtId="1984192682560"
 />
 <FileIo
-	RtId="2880899282864"
+	RtId="1984192683056"
 />
 <FileIo
-	RtId="2880899288816"
+	RtId="1984198205936"
 />
 <FileIo
-	RtId="2880899286832"
+	RtId="1984198206432"
 />
 </FileIoMgr>
 <SerialIoMgr>
@@ -106,7 +106,7 @@
 <TcpIo
 	RtName="[None]"
 	RtType="7"
-	RtId="2880899579920"
+	RtId="1983997897824"
 	ValType="1024"
 	Port="20000"
 	HostnameOrIP="192.168.0.252"
@@ -123,7 +123,7 @@
 <TcpIo
 	RtName="[None]"
 	RtType="7"
-	RtId="2880899581840"
+	RtId="1983997897104"
 	ValType="1024"
 	Port="20000"
 	HostnameOrIP="127.0.0.1"
@@ -157,7 +157,7 @@
 <Sub
 	RtName="Main"
 	RtType="5"
-	RtId="2880892095200"
+	RtId="1984197697280"
 	ParentInstr="0"
 	InstrType="2"
 	Collapsed="0"
@@ -172,7 +172,7 @@
 <Instruction
 	RtName="imgA"
 	RtType="5"
-	RtId="2880899279920"
+	RtId="1984197698208"
 	ParentInstr="0"
 	InstrType="3"
 	Collapsed="0"
@@ -221,7 +221,7 @@
 	AcqTimeoutNoErrSkipExec="0">
 <Inputs>
 <id0
-	RtId="2880899631488"
+	RtId="1984205975376"
 	Connected="0">
 <Obj
 	Type="1"
@@ -231,7 +231,7 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2880900156928"
+	RtId="1984204762224"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -239,14 +239,14 @@
 	Lmark="0">
 <Obj
 	Type="3"
-	Val="0.4566000010818243"
+	Val="0.4739999994635582"
 />
 <Annot
 	Type="6"
 	X="-1"
 	Y="-1"
 	Clr="0"
-	Text="acq time: 0.46"
+	Text="acq time: 0.47"
 	Display="1"
 	Highlight="0"
 	So="0">
@@ -257,7 +257,7 @@
 </Annot>
 </id0>
 <id1
-	RtId="2880900229792"
+	RtId="1984198336944"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -283,7 +283,7 @@
 </Annot>
 </id1>
 <id2
-	RtId="2880892385024"
+	RtId="1984198337744"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -324,7 +324,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2880899586128"
+	RtId="1984205953552"
 	ValType="1027">
 <Obj
 	Type="10">
@@ -337,29 +337,29 @@
 <Instruction
 	RtName="Begin"
 	RtType="5"
-	RtId="2880899130144"
-	ParentInstr="2880899279920"
+	RtId="1984204789184"
+	ParentInstr="1984197698208"
 	InstrType="4"
 	Collapsed="0"
-	ParentSo="2880899279920"
+	ParentSo="1984197698208"
 />
 <Instruction
 	RtName="Receive TCP Command"
 	RtType="5"
-	RtId="2880899127424"
+	RtId="1984204789456"
 	ParentInstr="0"
 	InstrType="1001"
 	Collapsed="0">
 <Inputs>
 <id0
-	RtId="2880899629408"
-	Connected="2880899581840">
+	RtId="1984205970176"
+	Connected="1983997897104">
 <Obj
 	Type="0"
 />
 </id0>
 <id1
-	RtId="2880899627744"
+	RtId="1984205975584"
 	Connected="0">
 <Obj
 	Type="3"
@@ -367,17 +367,17 @@
 />
 </id1>
 <id2
-	RtId="2880899628992"
+	RtId="1984205976208"
 	Connected="0">
 <Obj
 	Type="3"
-	Val="1000"
+	Val="0"
 />
 </id2>
 </Inputs>
 <Outputs>
 <id0
-	RtId="2880892385824"
+	RtId="1984198338544"
 	ConnVar="0"
 	Watch="1"
 	SpcOn="0"
@@ -389,13 +389,13 @@
 />
 <Annot
 	Type="6"
-	X="-1"
-	Y="-1"
+	X="2"
+	Y="19"
 	Clr="0"
 	Text="text: "
 	Display="1"
 	Highlight="0"
-	So="0">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -403,7 +403,7 @@
 </Annot>
 </id0>
 <id1
-	RtId="2880892386624"
+	RtId="1984198339344"
 	ConnVar="0"
 	Watch="1"
 	SpcOn="0"
@@ -429,7 +429,7 @@
 </Annot>
 </id1>
 <id2
-	RtId="2880795655872"
+	RtId="1984206399200"
 	ConnVar="0"
 	Watch="1"
 	SpcOn="0"
@@ -446,8 +446,8 @@
 	Clr="0"
 	Text="result: False"
 	Display="1"
-	Highlight="0"
-	So="2880899279920">
+	Highlight="1"
+	So="0">
 <Coord
 	Size="0"
 	Value=""
@@ -455,7 +455,7 @@
 </Annot>
 </id2>
 <id3
-	RtId="2880795656672"
+	RtId="1984206400000"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -487,7 +487,7 @@
 <Instruction
 	RtName="ifelseA"
 	RtType="5"
-	RtId="2880892511600"
+	RtId="1984198122048"
 	ParentInstr="0"
 	InstrType="11"
 	Collapsed="0"
@@ -502,7 +502,7 @@
 <Instruction
 	RtName="RectA"
 	RtType="5"
-	RtId="2880795657472"
+	RtId="1984206400800"
 	ParentInstr="0"
 	InstrType="1"
 	Collapsed="0"
@@ -521,7 +521,7 @@
 	Selected="0"
 	Tolerance="0"
 	Cond="FALSE"
-	RoiSoRtId="2880899279920"
+	RoiSoRtId="1984197698208"
 	RoiAlignId="0">
 <Coords
 	Rotation="0"
@@ -544,12 +544,12 @@
 	PreprocIndex="0"
 	RtName="prepA"
 	RtType="5"
-	RtId="2880795109312"
-	ParentInstr="2880795657472"
+	RtId="1984205898016"
+	ParentInstr="1984206400800"
 	InstrType="18"
 	Collapsed="0"
 	ProxyHandleRtId="0"
-	SoRtId="2880795657472"
+	SoRtId="1984206400800"
 	Tag="LE03_Socket_Test-RectA-prepA"
 	ImgProcId="_CIpeMonoDilate_">
 <Inputs
@@ -560,7 +560,7 @@
 <id0
 	RtName="execute times"
 	RtType="2"
-	RtId="2880899120352"
+	RtId="1984204793536"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -576,19 +576,19 @@
 	AlgIndex="0"
 	RtName="algA"
 	RtType="5"
-	RtId="2880795110272"
-	ParentInstr="2880795657472"
+	RtId="1984205892576"
+	ParentInstr="1984206400800"
 	InstrType="19"
 	Collapsed="0"
 	ProxyHandleRtId="0"
-	SoRtId="2880795657472"
+	SoRtId="1984206400800"
 	Tag="LE03_Socket_Test-RectA-algA"
 	ImgProcId="_CIpeConnectivityBinary_">
 <Inputs
 />
 <Outputs>
 <id0
-	RtId="2880900959408"
+	RtId="1984207176704"
 	ConnVar="0"
 	Watch="1"
 	SpcOn="0"
@@ -614,7 +614,7 @@
 </Annot>
 </id0>
 <id1
-	RtId="2880900960208"
+	RtId="1984207177504"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -632,7 +632,7 @@
 	Text="centroid[0]: (62.00, 53.00)"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="2"
 	Value="62,53"
@@ -640,7 +640,7 @@
 </Annot>
 </id1>
 <id2
-	RtId="2880900961008"
+	RtId="1984207178304"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -661,7 +661,7 @@
 	Text="centroid[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -669,7 +669,7 @@
 </Annot>
 </id2>
 <id3
-	RtId="2880900961808"
+	RtId="1984207179104"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -698,7 +698,7 @@
 </Annot>
 </id3>
 <id4
-	RtId="2880900962608"
+	RtId="1984207179904"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -727,7 +727,7 @@
 </Annot>
 </id4>
 <id5
-	RtId="2880900963408"
+	RtId="1984207180704"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -756,7 +756,7 @@
 </Annot>
 </id5>
 <id6
-	RtId="2880900964208"
+	RtId="1984207181504"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -785,7 +785,7 @@
 </Annot>
 </id6>
 <id7
-	RtId="2880900965008"
+	RtId="1984207182304"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -814,7 +814,7 @@
 </Annot>
 </id7>
 <id8
-	RtId="2880900965808"
+	RtId="1984207183104"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -835,7 +835,7 @@
 	Text="bbox tl[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -843,7 +843,7 @@
 </Annot>
 </id8>
 <id9
-	RtId="2880900973088"
+	RtId="1984197769504"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -864,7 +864,7 @@
 	Text="bbox br[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -872,7 +872,7 @@
 </Annot>
 </id9>
 <id10
-	RtId="2880900966688"
+	RtId="1984197767104"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -901,7 +901,7 @@
 </Annot>
 </id10>
 <id11
-	RtId="2880900967488"
+	RtId="1984197765504"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -930,7 +930,7 @@
 </Annot>
 </id11>
 <id12
-	RtId="2880900968288"
+	RtId="1984197764704"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -959,7 +959,7 @@
 </Annot>
 </id12>
 <id13
-	RtId="2880900969088"
+	RtId="1984197768704"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -988,7 +988,7 @@
 </Annot>
 </id13>
 <id14
-	RtId="2880900973888"
+	RtId="1984197767904"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1017,7 +1017,7 @@
 </Annot>
 </id14>
 <id15
-	RtId="2880900971488"
+	RtId="1984197770304"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1046,7 +1046,7 @@
 </Annot>
 </id15>
 <id16
-	RtId="2880900969888"
+	RtId="1984197766304"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1075,7 +1075,7 @@
 </Annot>
 </id16>
 <id17
-	RtId="2880900972288"
+	RtId="1984197771104"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1104,7 +1104,7 @@
 </Annot>
 </id17>
 <id18
-	RtId="2880900970688"
+	RtId="1984197763904"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1133,7 +1133,7 @@
 </Annot>
 </id18>
 <id19
-	RtId="2880892601664"
+	RtId="1984207198384"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1162,7 +1162,7 @@
 </Annot>
 </id19>
 <id20
-	RtId="2880892596864"
+	RtId="1984207199184"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1183,7 +1183,7 @@
 	Text="feret bounding box center[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -1191,7 +1191,7 @@
 </Annot>
 </id20>
 <id21
-	RtId="2880892604864"
+	RtId="1984207185584"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1212,7 +1212,7 @@
 	Text="feret bounding box lt[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -1220,7 +1220,7 @@
 </Annot>
 </id21>
 <id22
-	RtId="2880892600064"
+	RtId="1984207183984"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1241,7 +1241,7 @@
 	Text="feret bounding box lr[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -1249,7 +1249,7 @@
 </Annot>
 </id22>
 <id23
-	RtId="2880892591264"
+	RtId="1984207193584"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1270,7 +1270,7 @@
 	Text="feret bounding box br[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -1278,7 +1278,7 @@
 </Annot>
 </id23>
 <id24
-	RtId="2880892599264"
+	RtId="1984207187984"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1299,7 +1299,7 @@
 	Text="feret bounding box bl[]: (...) [0]"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -1311,7 +1311,7 @@
 <id0
 	RtName="black blobs"
 	RtType="2"
-	RtId="2880899123072"
+	RtId="1984204791632"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1322,7 +1322,7 @@
 <id1
 	RtName="8 way"
 	RtType="2"
-	RtId="2880899132592"
+	RtId="1984204794896"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1333,7 +1333,7 @@
 <id2
 	RtName="min area"
 	RtType="2"
-	RtId="2880899132864"
+	RtId="1984204787552"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1344,7 +1344,7 @@
 <id3
 	RtName="max area"
 	RtType="2"
-	RtId="2880899121440"
+	RtId="1984204788640"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1355,7 +1355,7 @@
 <id4
 	RtName="min width"
 	RtType="2"
-	RtId="2880899121712"
+	RtId="1984204788368"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1366,7 +1366,7 @@
 <id5
 	RtName="max width"
 	RtType="2"
-	RtId="2880899130416"
+	RtId="1984204795168"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1377,7 +1377,7 @@
 <id6
 	RtName="min height"
 	RtType="2"
-	RtId="2880899125520"
+	RtId="1984204789728"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1388,7 +1388,7 @@
 <id7
 	RtName="max height"
 	RtType="2"
-	RtId="2880899133136"
+	RtId="1984204780480"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1399,7 +1399,7 @@
 <id8
 	RtName="max returned"
 	RtType="2"
-	RtId="2880899120624"
+	RtId="1984204783472"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1410,7 +1410,7 @@
 <id9
 	RtName="ignore blobs touching borders"
 	RtType="2"
-	RtId="2880899121168"
+	RtId="1984204784016"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1421,7 +1421,7 @@
 <id10
 	RtName="enable sorting"
 	RtType="2"
-	RtId="2880899122528"
+	RtId="1984204784288"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1432,7 +1432,7 @@
 <id11
 	RtName="descending"
 	RtType="2"
-	RtId="2880899125792"
+	RtId="1984204790000"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1443,7 +1443,7 @@
 <id12
 	RtName="sorting criteria"
 	RtType="2"
-	RtId="2880899121984"
+	RtId="1984204784560"
 	ValType="263"
 	Connected="0">
 <Obj
@@ -1454,7 +1454,7 @@
 <id13
 	RtName="enable moment-related calculations"
 	RtType="2"
-	RtId="2880899123344"
+	RtId="1984204784832"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1465,7 +1465,7 @@
 <id14
 	RtName="first blob bounding box"
 	RtType="2"
-	RtId="2880899124704"
+	RtId="1984204785104"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1476,7 +1476,7 @@
 <id15
 	RtName="bounding boxes"
 	RtType="2"
-	RtId="2880899123616"
+	RtId="1984204785648"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1487,7 +1487,7 @@
 <id17
 	RtName="ellipse axes"
 	RtType="2"
-	RtId="2880899127696"
+	RtId="1984196843392"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1498,7 +1498,7 @@
 <id18
 	RtName="labels"
 	RtType="2"
-	RtId="2880899129872"
+	RtId="1984207213440"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1509,7 +1509,7 @@
 <id20
 	RtName="feret bounding boxes"
 	RtType="2"
-	RtId="2880899123888"
+	RtId="1984207215072"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1520,7 +1520,7 @@
 <id21
 	RtName="enable Feret-related calculations"
 	RtType="2"
-	RtId="2880899134224"
+	RtId="1984207200384"
 	ValType="256"
 	Connected="0">
 <Obj
@@ -1531,7 +1531,7 @@
 <id22
 	RtName="feret angles"
 	RtType="2"
-	RtId="2880899126880"
+	RtId="1984207208272"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1542,7 +1542,7 @@
 <id23
 	RtName="min ellipse major"
 	RtType="2"
-	RtId="2880899133680"
+	RtId="1984207209632"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1553,7 +1553,7 @@
 <id24
 	RtName="max ellipse major"
 	RtType="2"
-	RtId="2880899127968"
+	RtId="1984207215888"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1564,7 +1564,7 @@
 <id25
 	RtName="min ellipse minor"
 	RtType="2"
-	RtId="2880899133408"
+	RtId="1984207208544"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1575,7 +1575,7 @@
 <id26
 	RtName="max ellipse minor"
 	RtType="2"
-	RtId="2880899124160"
+	RtId="1984207205280"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1586,7 +1586,7 @@
 <id27
 	RtName="min ellipse angle"
 	RtType="2"
-	RtId="2880899124432"
+	RtId="1984207211536"
 	ValType="258"
 	Connected="0">
 <Obj
@@ -1597,7 +1597,7 @@
 <id28
 	RtName="max ellipse angle"
 	RtType="2"
-	RtId="2880899126064"
+	RtId="1984207207456"
 	ValType="258"
 	Connected="0">
 <Obj
@@ -1608,7 +1608,7 @@
 <id29
 	RtName="min ellipse roundness"
 	RtType="2"
-	RtId="2880899128240"
+	RtId="1984207213168"
 	ValType="258"
 	Connected="0">
 <Obj
@@ -1619,7 +1619,7 @@
 <id30
 	RtName="max ellipse roundness"
 	RtType="2"
-	RtId="2880899128512"
+	RtId="1984207212080"
 	ValType="258"
 	Connected="0">
 <Obj
@@ -1630,7 +1630,7 @@
 <id31
 	RtName="min feret width"
 	RtType="2"
-	RtId="2880899130688"
+	RtId="1984207203376"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1641,7 +1641,7 @@
 <id32
 	RtName="max feret width"
 	RtType="2"
-	RtId="2880899133952"
+	RtId="1984207213712"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1652,7 +1652,7 @@
 <id33
 	RtName="min feret height"
 	RtType="2"
-	RtId="2880899130960"
+	RtId="1984207209360"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1663,7 +1663,7 @@
 <id34
 	RtName="max feret height"
 	RtType="2"
-	RtId="2880886251872"
+	RtId="1984207202832"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1674,7 +1674,7 @@
 <id35
 	RtName="min hole count"
 	RtType="2"
-	RtId="2880886252416"
+	RtId="1984207208816"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1685,7 +1685,7 @@
 <id36
 	RtName="max hole count"
 	RtType="2"
-	RtId="2880900989312"
+	RtId="1984207203648"
 	ValType="257"
 	Connected="0">
 <Obj
@@ -1699,7 +1699,7 @@
 <Proxy
 	RtName="[None]"
 	RtType="7"
-	RtId="2880899586448"
+	RtId="1984205960752"
 	ValType="1028">
 <Obj
 	Type="10">
@@ -1712,43 +1712,43 @@
 <Instruction
 	RtName="End"
 	RtType="5"
-	RtId="2880900988224"
-	ParentInstr="2880899279920"
+	RtId="1984207210176"
+	ParentInstr="1984197698208"
 	InstrType="5"
 	Collapsed="0"
-	ParentSo="2880899279920"
+	ParentSo="1984197698208"
 />
 <Instruction
 	RtName="If"
 	RtType="5"
-	RtId="2880900985504"
-	ParentInstr="2880892511600"
+	RtId="1984207208000"
+	ParentInstr="1984198122048"
 	InstrType="15"
 	Collapsed="0"
-	IfElseParent="2880892511600"
+	IfElseParent="1984198122048"
 />
 <Instruction
 	RtName="Else"
 	RtType="5"
-	RtId="2880900980336"
-	ParentInstr="2880892511600"
+	RtId="1984207200928"
+	ParentInstr="1984198122048"
 	InstrType="16"
 	Collapsed="0"
-	IfElseParent="2880892511600"
+	IfElseParent="1984198122048"
 />
 <Instruction
 	FormulaId="_Ipe_Numeric_Increment_"
 	RtName="IncrementB"
 	RtType="5"
-	RtId="2880900976528"
+	RtId="1984207211264"
 	ParentInstr="0"
 	InstrType="17"
 	Collapsed="1"
 	Tag="LE03_Socket_Test-IncrementB">
 <Inputs>
 <id0
-	RtId="2880899629824"
-	Connected="2880899405424">
+	RtId="1984205976416"
+	Connected="1984206193632">
 <Obj
 	Type="3"
 	Val="0"
@@ -1757,25 +1757,25 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2880892592864"
-	ConnVar="2880899405424"
+	RtId="1984207191984"
+	ConnVar="1984206193632"
 	Watch="0"
 	SpcOn="0"
 	Hidden="0"
 	Lmark="0">
 <Obj
 	Type="3"
-	Val="1952"
+	Val="1991"
 />
 <Annot
 	Type="6"
 	X="2"
 	Y="19"
 	Clr="0"
-	Text="incremented: 1952.00"
+	Text="incremented: 1991.00"
 	Display="1"
 	Highlight="0"
-	So="2880899279920">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -1790,14 +1790,14 @@
 	FormulaId="_Ipe_String_CPrintfNum_"
 	RtName="PrintfNumA"
 	RtType="5"
-	RtId="2880900990128"
+	RtId="1984207207728"
 	ParentInstr="0"
 	InstrType="17"
 	Collapsed="0"
 	Tag="LE03_Socket_Test-PrintfNumA">
 <Inputs>
 <id0
-	RtId="2880899627952"
+	RtId="1984205973920"
 	Connected="0">
 <Obj
 	Type="4"
@@ -1805,8 +1805,8 @@
 />
 </id0>
 <id1
-	RtId="2880899626288"
-	Connected="2880899405424">
+	RtId="1984205974128"
+	Connected="1984206193632">
 <Obj
 	Type="3"
 	Val="0"
@@ -1815,7 +1815,7 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2880892602464"
+	RtId="1984207196784"
 	ConnVar="0"
 	Watch="1"
 	SpcOn="0"
@@ -1823,17 +1823,17 @@
 	Lmark="0">
 <Obj
 	Type="4"
-	Val="JS:sherlock_index=1952; sherlock_result_x = 13.259;"
+	Val="JS:sherlock_index=1991; sherlock_result_x = 13.259;"
 />
 <Annot
 	Type="6"
-	X="-1"
-	Y="-1"
+	X="2"
+	Y="2"
 	Clr="0"
-	Text="formatted string: JS:sherlock_index=1952; sherlock_result_x = 13.259;"
+	Text="formatted string: JS:sherlock_index=1991; sherlock_result_x = 13.259;"
 	Display="1"
 	Highlight="0"
-	So="0">
+	So="1984197698208">
 <Coord
 	Size="0"
 	Value=""
@@ -1847,21 +1847,21 @@
 <Instruction
 	RtName="Send TCP Response"
 	RtType="5"
-	RtId="2880900974896"
+	RtId="1984207201744"
 	ParentInstr="0"
 	InstrType="1000"
 	Collapsed="0">
 <Inputs>
 <id0
-	RtId="2880899631904"
-	Connected="2880899581840">
+	RtId="1984205976624"
+	Connected="1983997897104">
 <Obj
 	Type="0"
 />
 </id0>
 <id1
-	RtId="2880899631072"
-	Connected="2880892602464">
+	RtId="1984205977040"
+	Connected="1984207196784">
 <Obj
 	Type="4"
 	Val="(123,1)"
@@ -1870,7 +1870,7 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2880892592064"
+	RtId="1984207195984"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1896,7 +1896,7 @@
 </Annot>
 </id0>
 <id1
-	RtId="2880892593664"
+	RtId="1984207184784"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1928,21 +1928,21 @@
 <Instruction
 	RtName="Send TCP String"
 	RtType="5"
-	RtId="2880900990672"
+	RtId="1984207210448"
 	ParentInstr="0"
 	InstrType="1000"
 	Collapsed="0"
 	ExecDisabled="1">
 <Inputs>
 <id0
-	RtId="2880899632112"
-	Connected="2880899581840">
+	RtId="1984205970384"
+	Connected="1983997897104">
 <Obj
 	Type="0"
 />
 </id0>
 <id1
-	RtId="2880899627120"
+	RtId="1984205976832"
 	Connected="0">
 <Obj
 	Type="4"
@@ -1952,7 +1952,7 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2880892603264"
+	RtId="1984207197584"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -1978,7 +1978,7 @@
 </Annot>
 </id0>
 <id1
-	RtId="2880892600864"
+	RtId="1984207186384"
 	ConnVar="0"
 	Watch="0"
 	SpcOn="0"
@@ -2011,15 +2011,15 @@
 	FormulaId="_Ipe_Numeric_Increment_"
 	RtName="IncrementA"
 	RtType="5"
-	RtId="2880900975440"
+	RtId="1984207205552"
 	ParentInstr="0"
 	InstrType="17"
 	Collapsed="0"
 	Tag="LE03_Socket_Test-IncrementA">
 <Inputs>
 <id0
-	RtId="2880899627536"
-	Connected="2880899409168">
+	RtId="1984205973088"
+	Connected="1984206198384">
 <Obj
 	Type="3"
 	Val="0"
@@ -2028,22 +2028,22 @@
 </Inputs>
 <Outputs>
 <id0
-	RtId="2880892597664"
-	ConnVar="2880899409168"
+	RtId="1984207187184"
+	ConnVar="1984206198384"
 	Watch="0"
 	SpcOn="0"
 	Hidden="0"
 	Lmark="0">
 <Obj
 	Type="3"
-	Val="28788"
+	Val="31307"
 />
 <Annot
 	Type="6"
 	X="-1"
 	Y="-1"
 	Clr="0"
-	Text="incremented: 28788.00"
+	Text="incremented: 31307.00"
 	Display="1"
 	Highlight="0"
 	So="0">
@@ -2063,71 +2063,71 @@
 	Parent="0">
 <Children>
 <Child
-	Id="2880892095200"
+	Id="1984197697280"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2880892095200">
+	Parent="1984197697280">
 <Children>
 <Child
-	Id="2880899279920"
+	Id="1984197698208"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2880899279920">
+	Parent="1984197698208">
 <Children>
 <Child
-	Id="2880899130144"
+	Id="1984204789184"
 />
 <Child
-	Id="2880899127424"
+	Id="1984204789456"
 />
 <Child
-	Id="2880892511600"
+	Id="1984198122048"
 />
 <Child
-	Id="2880795657472"
+	Id="1984206400800"
 />
 <Child
-	Id="2880900988224"
+	Id="1984207210176"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2880892511600">
+	Parent="1984198122048">
 <Children>
 <Child
-	Id="2880900985504"
+	Id="1984207208000"
 />
 <Child
-	Id="2880900980336"
+	Id="1984207200928"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2880900985504">
+	Parent="1984207208000">
 <Children>
 <Child
-	Id="2880900976528"
+	Id="1984207211264"
 />
 <Child
-	Id="2880900990128"
+	Id="1984207207728"
 />
 <Child
-	Id="2880900974896"
+	Id="1984207201744"
 />
 <Child
-	Id="2880900990672"
+	Id="1984207210448"
 />
 </Children>
 </Branch>
 <Branch
-	Parent="2880900980336">
+	Parent="1984207200928">
 <Children>
 <Child
-	Id="2880900975440"
+	Id="1984207205552"
 />
 </Children>
 </Branch>
@@ -2136,19 +2136,19 @@
 </Subroutines>
 <Watched>
 <Rdg
-	Id="2880795655872"
+	Id="1984206399200"
 />
 <Rdg
-	Id="2880892385824"
+	Id="1984198338544"
 />
 <Rdg
-	Id="2880892386624"
+	Id="1984198339344"
 />
 <Rdg
-	Id="2880892602464"
+	Id="1984207196784"
 />
 <Rdg
-	Id="2880900959408"
+	Id="1984207176704"
 />
 </Watched>
 </Investigation>
